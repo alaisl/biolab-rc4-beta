@@ -1,0 +1,7 @@
+BIOLAB RC4 — BÊTA DE TEST HORS PRODUCTION
+
+Ne pas remplacer les fichiers du BioLab actuel. Publier les trois fichiers index.html, app.js et demo.js dans un dépôt de test distinct, idéalement sur une origine distincte. Un site GitHub Pages public n'est pas privé : ne pas y ajouter de données personnelles. Cette version ne contient que des données fictives, utilise un compte simulé et bloque les connexions réseau via CSP. Aucun vrai PDF ni Gemini.
+
+Tests locaux : node test.cjs (Node 22). Six assertions de scénarios passent. Les clics, la persistance après fermeture et le rendu Safari restent à vérifier.
+
+Parcours : ouvrir le TD fictif, sélectionner le CM et le TD fictifs, accepter la simulation, répondre « Il pompe des protons », vérifier la proposition, demander un indice, répondre « Il ne pompe pas de protons », choisir un bilan, rouvrir le TD. Noter toute erreur. Ne pas saisir de données personnelles.
